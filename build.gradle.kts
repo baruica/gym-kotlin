@@ -1,7 +1,7 @@
 plugins {
     kotlin("jvm") version "2.5.0"
     id("io.kotest") version "6.2.7"
-    id("com.autonomousapps.dependency-analysis") version "3.20.4"
+    id("com.autonomousapps.dependency-analysis") version "3.21.0"
 }
 
 java {
